@@ -1,0 +1,45 @@
+#######################################
+# Syntax Coloring Map For JsonWriter
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+JsonWriter	KEYWORD1
+RootType	KEYWORD1
+JsonKey	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+close	KEYWORD2
+fromFlash	KEYWORD2
+flashKey	KEYWORD2
+beginObject	KEYWORD2
+endObject	KEYWORD2
+beginArray	KEYWORD2
+endArray	KEYWORD2
+item	KEYWORD2
+itemFixed	KEYWORD2
+itemNull	KEYWORD2
+beginString	KEYWORD2
+print	KEYWORD2
+write	KEYWORD2
+printHex	KEYWORD2
+endString	KEYWORD2
+field	KEYWORD2
+fieldNull	KEYWORD2
+fieldFixed	KEYWORD2
+getIndentSpaces	KEYWORD2
+getDepth	KEYWORD2
+unwindTo	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+Object	LITERAL1
+Array	LITERAL1
+None	LITERAL1
